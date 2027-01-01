@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>İletişim - Harun Buğra İşcan</title>
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="about.html">Hakkımda</a></li>
+        <li><a href="projects.html">Projelerim</a></li>
+        <li><a href="contact.html">İletişim</a></li>
+      </ul>
+    </nav>
+
+    <main class="contact-page">
+      <!-- Üst Başlık -->
+      <div class="contact-header">
+        <span class="contact-eyebrow">BENİMLE İLETİŞİME GEÇ</span>
+        <h1>Birlikte İletişim Kuralım.</h1>
+        <p>
+          Aklında bir proje, fikir veya soru mu var? Benimle iletişime
+          geçebilirsin.
+        </p>
+      </div>
+
+      <!-- 2x2 İletişim Kartları -->
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-card-icon">📧</div>
+          <h3>E-posta</h3>
+          <p class="contact-card-value">haruniscan546@gmail.com</p>
+          <p class="contact-card-desc">
+            Benimle e-posta üzerinden iletişime geçebilirsin.
+          </p>
+          <a href="mailto:haruniscan546@gmail.com" class="contact-card-link"
+            >E-posta Gönder ↗</a
+          >
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon">💼</div>
+          <h3>LinkedIn</h3>
+          <p class="contact-card-desc">
+            Profesyonel profilimi ziyaret edebilirsin.
+          </p>
+          <a
+            href="https://www.linkedin.com/"
+            target="_blank"
+            class="contact-card-link"
+            >Profilimi Görüntüle ↗</a
+          >
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon">💻</div>
+          <h3>GitHub</h3>
+          <p class="contact-card-desc">
+            Kodlarımı ve projelerimi inceleyebilirsin.
+          </p>
+          <a
+            href="https://github.com/"
+            target="_blank"
+            class="contact-card-link"
+            >GitHub Profilim ↗</a
+          >
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon">🎓</div>
+          <h3>Eğitim</h3>
+          <p class="contact-card-value">Batman Üniversitesi</p>
+          <p class="contact-card-desc">Bilgisayar Mühendisliği — 1. Sınıf</p>
+          <a href="about.html" class="contact-card-link">Hakkımda ↗</a>
+        </div>
+      </div>
+
+      <!-- Alt Mesaj Formu Kartı -->
+      <section class="form-wrapper">
+        <div class="form-header">
+          <span class="contact-eyebrow">✉ MESAJ FORMU</span>
+          <h2>Mesajını Bana İlet</h2>
+          <p>Görüş, öneri ve soruların için aşağıdaki formu doldurabilirsin.</p>
+        </div>
+
+        <form id="contactForm" class="contact-form-full">
+          <label for="name">Ad Soyad</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Adınızı giriniz"
+          />
+
+          <label for="email">E-posta Adresi</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="ornek@mail.com"
+          />
+
+          <label for="subject">Konu</label>
+          <input
+            type="text"
+            id="subject"
+            name="subject"
+            placeholder="Mesaj konusu"
+          />
+
+          <label for="message">Mesajınız</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            placeholder="Mesajınızı buraya yazınız..."
+          ></textarea>
+
+          <div id="formStatus" class="form-status"></div>
+
+          <button type="submit" class="btn btn-submit">Mesaj Gönder ✈</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

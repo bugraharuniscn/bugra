@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>C Algoritma Çalışmaları</title>
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="about.html">Hakkımda</a></li>
+        <li><a href="projects.html">Projelerim</a></li>
+        <li><a href="contact.html">İletişim</a></li>
+      </ul>
+    </nav>
+
+    <main class="container">
+      <h1>C Algoritma Çalışmaları</h1>
+      <p class="page-subtitle">
+        Batman Üniversitesi - Programlama ve Algoritmalar Dersi (Dev-C++)
+      </p>
+
+      <div class="code-card">
+        <h3>1. Faktöriyel Hesaplama</h3>
+        <p>
+          Kullanıcıdan alınan bir sayının faktöriyelini <code>for</code> döngüsü
+          ile hesaplar.
+        </p>
+        <pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    int n, i;
+    unsigned long long faktoriyel = 1;
+
+    printf("Bir sayi giriniz: ");
+    scanf("%d", &n);
+
+    for (i = 1; i &lt;= n; i++) {
+        faktoriyel *= i;
+    }
+
+    printf("%d! = %llu\n", n, faktoriyel);
+    return 0;
+}</code></pre>
+      </div>
+
+      <div class="code-card">
+        <h3>2. 5 Sayıdan Pozitif Olanları Sayma</h3>
+        <p>Girilen 5 sayıdan kaç tanesinin sıfırdan büyük olduğunu bulur.</p>
+        <pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    int i, sayi, pozitif = 0;
+
+    for (i = 1; i &lt;= 5; i++) {
+        printf("%d. sayiyi giriniz: ", i);
+        scanf("%d", &sayi);
+        if (sayi &gt; 0) {
+            pozitif++;
+        }
+    }
+
+    printf("Toplam pozitif sayi: %d\n", pozitif);
+    return 0;
+}</code></pre>
+      </div>
+
+      <div class="code-card">
+        <h3>3. 1'den 50'ye Kadar 3 ve 5'e Bölünen Sayılar</h3>
+        <p>
+          Mod alma (<code>%</code>) operatörü ve <code>for</code> döngüsü
+          kullanarak her iki sayıya tam bölünenleri listeler.
+        </p>
+        <pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    int i;
+    printf("1-50 arasi 3 ve 5'e tam bolunen sayilar:\n");
+
+    for (i = 1; i &lt;= 50; i++) {
+        if (i % 3 == 0 &amp;&amp; i % 5 == 0) {
+            printf("%d\n", i);
+        }
+    }
+    return 0;
+}</code></pre>
+      </div>
+
+      <div class="code-card">
+        <h3>4. Seri Toplamı Hesaplama (1 + x¹ + x² + ... + xⁿ)</h3>
+        <p>
+          Kullanıcıdan alınan <code>x</code> tabanı ve <code>n</code> üs
+          değerine göre geometrik serinin toplamını hesaplar.
+        </p>
+        <pre><code>#include &lt;stdio.h&gt;
+#include &lt;math.h&gt;
+
+int main() {
+    int n, i;
+    double x, toplam = 0;
+
+    printf("x degerini giriniz: ");
+    scanf("%lf", &x);
+    printf("n degerini giriniz: ");
+    scanf("%d", &n);
+
+    for (i = 0; i &lt;= n; i++) {
+        toplam += pow(x, i);
+    }
+
+    printf("Seri toplami = %.2lf\n", toplam);
+    return 0;
+}</code></pre>
+      </div>
+
+      <div class="code-card">
+        <h3>5. Kendi Kuvvetlerinin Toplamı (1¹ + 2² + ... + Nᴺ)</h3>
+        <p>
+          1'den <code>N</code> sayısına kadar her sayının kendi kuvvetini alıp
+          toplamını ekrana yazdırır.
+        </p>
+        <pre><code>#include &lt;stdio.h&gt;
+#include &lt;math.h&gt;
+
+int main() {
+    int n, i;
+    double toplam = 0;
+
+    printf("N degerini giriniz: ");
+    scanf("%d", &n);
+
+    for (i = 1; i &lt;= n; i++) {
+        toplam += pow(i, i);
+    }
+
+    printf("Toplam = %.0lf\n", toplam);
+    return 0;
+}</code></pre>
+      </div>
+
+      <div class="code-card">
+        <h3>6. Parayı Lira ve Kuruş Olarak Ayırma</h3>
+        <p>
+          Ondalıklı olarak girilen bir tutarın tam kısmını lira, ondalıklı
+          kısmını ise kuruş olarak ayırır.
+        </p>
+        <pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    float tutar, ondalik;
+    int lira, kurus;
+
+    printf("Tutari giriniz (ornek 12.75): ");
+    scanf("%f", &tutar);
+
+    lira = (int)tutar;
+    ondalik = tutar - lira;
+    kurus = (int)(ondalik * 100 + 0.5);
+
+    printf("%d lira %d kurus\n", lira, kurus);
+    return 0;
+}</code></pre>
+      </div>
+
+      <div class="center-actions">
+        <a href="projects.html" class="btn">← Projelere Dön</a>
+      </div>
+    </main>
+    <script src="js/script.js"></script>
+  </body>
+</html>
